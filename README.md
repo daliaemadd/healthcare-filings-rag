@@ -1,5 +1,7 @@
 # Healthcare Filings RAG
 
+**[Try the live app](https://healthcare-filings-rag.onrender.com)** (it sleeps when idle, so the first visit can take a minute or two)
+
 Ask questions about healthcare companies' SEC filings and check every answer against its source. Runs entirely on your own machine, with a lighter version for free hosting.
 
 ## How it works
