@@ -1,0 +1,1210 @@
+{
+  "label": "step2-hybrid",
+  "date": "2026-12-26T02:26:12",
+  "settings": {
+    "llm": null,
+    "embeddings": "nomic-embed-text",
+    "k": 5,
+    "chunking": "structured",
+    "search_mode": "hybrid",
+    "reranker": null
+  },
+  "summary": {
+    "questions": 85,
+    "recall_at_k": 0.886,
+    "mrr": 0.71,
+    "median_seconds": 0.03
+  },
+  "rows": [
+    {
+      "id": "unh-01",
+      "type": "lookup",
+      "question": "What were UnitedHealth Group's total revenues for 2024?",
+      "seconds": 0.19,
+      "source_rank": 2,
+      "retrieved": [
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#268",
+        "UNH_2024_10-K#382",
+        "UNH_2024_10-K#438",
+        "UNH_2024_10-K#270"
+      ]
+    },
+    {
+      "id": "unh-02",
+      "type": "lookup",
+      "question": "What were 2024 net earnings attributable to UnitedHealth Group common shareholders?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#269",
+        "UNH_2024_10-K#271",
+        "UNH_2024_10-K#209",
+        "UNH_2024_10-K#272",
+        "UNH_2024_10-K#270"
+      ]
+    },
+    {
+      "id": "unh-03",
+      "type": "lookup",
+      "question": "What was UnitedHealth's diluted earnings per share in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#269",
+        "UNH_2024_10-K#207",
+        "UNH_2024_10-K#209",
+        "UNH_2024_10-K#355",
+        "UNH_2024_10-K#275"
+      ]
+    },
+    {
+      "id": "unh-04",
+      "type": "lookup",
+      "question": "How many people were affected by the Change Healthcare cyberattack?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#195",
+        "UNH_2024_10-K#193",
+        "UNH_2024_10-K#201",
+        "UNH_2024_10-K#194",
+        "UNH_2024_10-K#200"
+      ]
+    },
+    {
+      "id": "unh-05",
+      "type": "lookup",
+      "question": "About how many employees did UnitedHealth have at the end of 2024?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#216",
+        "UNH_2024_10-K#424",
+        "UNH_2024_10-K#217",
+        "UNH_2024_10-K#31",
+        "UNH_2024_10-K#207"
+      ]
+    },
+    {
+      "id": "unh-06",
+      "type": "lookup",
+      "question": "What share of UnitedHealth's consolidated revenues came from CMS premiums in 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#56",
+        "UNH_2024_10-K#284",
+        "UNH_2024_10-K#268",
+        "UNH_2024_10-K#207"
+      ]
+    },
+    {
+      "id": "unh-07",
+      "type": "lookup",
+      "question": "How large a loss did UnitedHealth record on the sale of its Brazil operations?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#371",
+        "UNH_2024_10-K#212",
+        "UNH_2024_10-K#213",
+        "UNH_2024_10-K#372",
+        "UNH_2024_10-K#373"
+      ]
+    },
+    {
+      "id": "unh-08",
+      "type": "comparison",
+      "question": "How did the medical care ratio change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#212",
+        "UNH_2024_10-K#210",
+        "UNH_2024_10-K#197",
+        "UNH_2024_10-K#199",
+        "UNH_2024_10-K#240"
+      ]
+    },
+    {
+      "id": "unh-09",
+      "type": "comparison",
+      "question": "How did cash provided by operating activities change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": 2,
+      "retrieved": [
+        "UNH_2024_10-K#226",
+        "UNH_2024_10-K#224",
+        "UNH_2024_10-K#225",
+        "UNH_2024_10-K#439",
+        "UNH_2024_10-K#442"
+      ]
+    },
+    {
+      "id": "unh-10",
+      "type": "comparison",
+      "question": "How many adjusted scripts did Optum Rx fulfill in 2024 compared with 2023?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#221",
+        "UNH_2024_10-K#45",
+        "UNH_2024_10-K#219",
+        "UNH_2024_10-K#46",
+        "UNH_2024_10-K#215"
+      ]
+    },
+    {
+      "id": "unh-11",
+      "type": "comparison",
+      "question": "How did the operating cost ratio change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": 5,
+      "retrieved": [
+        "UNH_2024_10-K#212",
+        "UNH_2024_10-K#213",
+        "UNH_2024_10-K#208",
+        "UNH_2024_10-K#210",
+        "UNH_2024_10-K#209"
+      ]
+    },
+    {
+      "id": "unh-12",
+      "type": "explanation",
+      "question": "Why did the medical care ratio increase in 2024?",
+      "seconds": 0.02,
+      "source_rank": 2,
+      "retrieved": [
+        "UNH_2024_10-K#212",
+        "UNH_2024_10-K#211",
+        "UNH_2024_10-K#210",
+        "UNH_2024_10-K#205",
+        "UNH_2024_10-K#199"
+      ]
+    },
+    {
+      "id": "unh-13",
+      "type": "explanation",
+      "question": "Why did Optum Insight's revenues decrease in 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#220",
+        "UNH_2024_10-K#43",
+        "UNH_2024_10-K#219",
+        "UNH_2024_10-K#221",
+        "UNH_2024_10-K#287"
+      ]
+    },
+    {
+      "id": "unh-14",
+      "type": "explanation",
+      "question": "What drove the decrease in the operating cost ratio in 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#212",
+        "UNH_2024_10-K#213",
+        "UNH_2024_10-K#210",
+        "UNH_2024_10-K#220",
+        "UNH_2024_10-K#240"
+      ]
+    },
+    {
+      "id": "unh-15",
+      "type": "unanswerable",
+      "question": "What percentage of medical claims did UnitedHealthcare deny in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#216",
+        "UNH_2024_10-K#217",
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#48",
+        "UNH_2024_10-K#370"
+      ]
+    },
+    {
+      "id": "unh-16",
+      "type": "unanswerable",
+      "question": "How many Medicare Advantage members does Humana have?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#54",
+        "UNH_2024_10-K#55",
+        "UNH_2024_10-K#218",
+        "UNH_2024_10-K#153",
+        "UNH_2024_10-K#155"
+      ]
+    },
+    {
+      "id": "unh-17",
+      "type": "unanswerable",
+      "question": "What were UnitedHealth's actual total revenues for full-year 2025?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#268",
+        "UNH_2024_10-K#341",
+        "UNH_2024_10-K#207",
+        "UNH_2024_10-K#339"
+      ]
+    },
+    {
+      "id": "cvs-01",
+      "type": "lookup",
+      "question": "What were CVS Health's total revenues in 2024?",
+      "seconds": 0.03,
+      "source_rank": 2,
+      "retrieved": [
+        "CVS_2024_10-K#511",
+        "CVS_2024_10-K#1023",
+        "CVS_2024_10-K#571",
+        "CVS_2024_10-K#542",
+        "CVS_2024_10-K#525"
+      ]
+    },
+    {
+      "id": "cvs-02",
+      "type": "lookup",
+      "question": "What was CVS Health's operating income in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#513",
+        "CVS_2024_10-K#553",
+        "CVS_2024_10-K#544",
+        "CVS_2024_10-K#565",
+        "CVS_2024_10-K#541"
+      ]
+    },
+    {
+      "id": "cvs-03",
+      "type": "lookup",
+      "question": "What was CVS Health's diluted earnings per share for 2024?",
+      "seconds": 0.03,
+      "source_rank": 5,
+      "retrieved": [
+        "CVS_2024_10-K#970",
+        "CVS_2024_10-K#963",
+        "CVS_2024_10-K#599",
+        "CVS_2024_10-K#486",
+        "CVS_2024_10-K#662"
+      ]
+    },
+    {
+      "id": "cvs-04",
+      "type": "lookup",
+      "question": "How many stores did CVS have at the end of 2024?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#630",
+        "CVS_2024_10-K#562",
+        "CVS_2024_10-K#124",
+        "CVS_2024_10-K#578",
+        "CVS_2024_10-K#833"
+      ]
+    },
+    {
+      "id": "cvs-05",
+      "type": "lookup",
+      "question": "What was CVS Health's medical membership as of December 31, 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#545",
+        "CVS_2024_10-K#57",
+        "CVS_2024_10-K#544",
+        "CVS_2024_10-K#516",
+        "CVS_2024_10-K#1045"
+      ]
+    },
+    {
+      "id": "cvs-06",
+      "type": "lookup",
+      "question": "How many MinuteClinic locations did CVS operate at the end of 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#99",
+        "CVS_2024_10-K#123",
+        "CVS_2024_10-K#104",
+        "CVS_2024_10-K#124",
+        "CVS_2024_10-K#94"
+      ]
+    },
+    {
+      "id": "cvs-07",
+      "type": "lookup",
+      "question": "How many additional retail stores does CVS plan to close in 2025?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#124",
+        "CVS_2024_10-K#833",
+        "CVS_2024_10-K#630",
+        "CVS_2024_10-K#1034",
+        "CVS_2024_10-K#535"
+      ]
+    },
+    {
+      "id": "cvs-08",
+      "type": "comparison",
+      "question": "How did the medical benefit ratio change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": 2,
+      "retrieved": [
+        "CVS_2024_10-K#542",
+        "CVS_2024_10-K#543",
+        "CVS_2024_10-K#285",
+        "CVS_2024_10-K#161",
+        "CVS_2024_10-K#540"
+      ]
+    },
+    {
+      "id": "cvs-09",
+      "type": "comparison",
+      "question": "How did net income attributable to CVS Health change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": 2,
+      "retrieved": [
+        "CVS_2024_10-K#663",
+        "CVS_2024_10-K#662",
+        "CVS_2024_10-K#869",
+        "CVS_2024_10-K#576",
+        "CVS_2024_10-K#513"
+      ]
+    },
+    {
+      "id": "cvs-10",
+      "type": "comparison",
+      "question": "What was CVS Health's interest expense in 2024 compared with 2023?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#514",
+        "CVS_2024_10-K#511",
+        "CVS_2024_10-K#576",
+        "CVS_2024_10-K#543",
+        "CVS_2024_10-K#571"
+      ]
+    },
+    {
+      "id": "cvs-11",
+      "type": "comparison",
+      "question": "How did CVS Health's effective income tax rate change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#515",
+        "CVS_2024_10-K#938",
+        "CVS_2024_10-K#941",
+        "CVS_2024_10-K#520",
+        "CVS_2024_10-K#663"
+      ]
+    },
+    {
+      "id": "cvs-12",
+      "type": "explanation",
+      "question": "Why did the medical benefit ratio increase in 2024?",
+      "seconds": 0.03,
+      "source_rank": 2,
+      "retrieved": [
+        "CVS_2024_10-K#542",
+        "CVS_2024_10-K#543",
+        "CVS_2024_10-K#286",
+        "CVS_2024_10-K#248",
+        "CVS_2024_10-K#516"
+      ]
+    },
+    {
+      "id": "cvs-13",
+      "type": "explanation",
+      "question": "Why did CVS Health's interest expense go up in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#514",
+        "CVS_2024_10-K#512",
+        "CVS_2024_10-K#943",
+        "CVS_2024_10-K#543",
+        "CVS_2024_10-K#552"
+      ]
+    },
+    {
+      "id": "cvs-14",
+      "type": "explanation",
+      "question": "Which segments drove CVS Health's total revenue growth in 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#511",
+        "CVS_2024_10-K#1023",
+        "CVS_2024_10-K#543",
+        "CVS_2024_10-K#551",
+        "CVS_2024_10-K#548"
+      ]
+    },
+    {
+      "id": "cvs-15",
+      "type": "unanswerable",
+      "question": "How many dollars did CVS lose to shoplifting in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#630",
+        "CVS_2024_10-K#749",
+        "CVS_2024_10-K#576",
+        "CVS_2024_10-K#174",
+        "CVS_2024_10-K#892"
+      ]
+    },
+    {
+      "id": "cvs-16",
+      "type": "unanswerable",
+      "question": "How many ExtraCare loyalty members does CVS have?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#771",
+        "CVS_2024_10-K#120",
+        "CVS_2024_10-K#772",
+        "CVS_2024_10-K#773",
+        "CVS_2024_10-K#775"
+      ]
+    },
+    {
+      "id": "cvs-17",
+      "type": "unanswerable",
+      "question": "What were CVS Health's actual total revenues for full-year 2025?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#1023",
+        "CVS_2024_10-K#542",
+        "CVS_2024_10-K#511",
+        "CVS_2024_10-K#776",
+        "CVS_2024_10-K#543"
+      ]
+    },
+    {
+      "id": "pfe-01",
+      "type": "lookup",
+      "question": "What were Pfizer's total revenues in 2024?",
+      "seconds": 0.03,
+      "source_rank": 3,
+      "retrieved": [
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#193",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#364",
+        "PFE_2024_10-K#826"
+      ]
+    },
+    {
+      "id": "pfe-02",
+      "type": "lookup",
+      "question": "How much did Pfizer spend on research and development in 2024?",
+      "seconds": 0.02,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#382",
+        "PFE_2024_10-K#592",
+        "PFE_2024_10-K#84",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#812"
+      ]
+    },
+    {
+      "id": "pfe-03",
+      "type": "lookup",
+      "question": "How many people did Pfizer employ at the end of 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#170",
+        "PFE_2024_10-K#302",
+        "PFE_2024_10-K#831",
+        "PFE_2024_10-K#123",
+        "PFE_2024_10-K#97"
+      ]
+    },
+    {
+      "id": "pfe-04",
+      "type": "lookup",
+      "question": "What were Pfizer's worldwide Eliquis revenues in 2024?",
+      "seconds": 0.03,
+      "source_rank": 3,
+      "retrieved": [
+        "PFE_2024_10-K#193",
+        "PFE_2024_10-K#365",
+        "PFE_2024_10-K#369",
+        "PFE_2024_10-K#366",
+        "PFE_2024_10-K#320"
+      ]
+    },
+    {
+      "id": "pfe-05",
+      "type": "lookup",
+      "question": "What was the total consideration transferred for Pfizer's acquisition of Seagen?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#551",
+        "PFE_2024_10-K#473",
+        "PFE_2024_10-K#559",
+        "PFE_2024_10-K#568",
+        "PFE_2024_10-K#552"
+      ]
+    },
+    {
+      "id": "pfe-06",
+      "type": "lookup",
+      "question": "How much did Pfizer pay in cash dividends in 2024?",
+      "seconds": 0.03,
+      "source_rank": 3,
+      "retrieved": [
+        "PFE_2024_10-K#448",
+        "PFE_2024_10-K#611",
+        "PFE_2024_10-K#491",
+        "PFE_2024_10-K#583",
+        "PFE_2024_10-K#493"
+      ]
+    },
+    {
+      "id": "pfe-07",
+      "type": "lookup",
+      "question": "How much in net cost savings does Pfizer expect from its Realigning Our Cost Base Program by the end of 2025?",
+      "seconds": 0.03,
+      "source_rank": 5,
+      "retrieved": [
+        "PFE_2024_10-K#595",
+        "PFE_2024_10-K#315",
+        "PFE_2024_10-K#596",
+        "PFE_2024_10-K#384",
+        "PFE_2024_10-K#383"
+      ]
+    },
+    {
+      "id": "pfe-08",
+      "type": "comparison",
+      "question": "How did Pfizer's cost of sales change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": 4,
+      "retrieved": [
+        "PFE_2024_10-K#379",
+        "PFE_2024_10-K#851",
+        "PFE_2024_10-K#820",
+        "PFE_2024_10-K#378",
+        "PFE_2024_10-K#586"
+      ]
+    },
+    {
+      "id": "pfe-09",
+      "type": "comparison",
+      "question": "How did net income attributable to Pfizer common shareholders change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#479",
+        "PFE_2024_10-K#846",
+        "PFE_2024_10-K#850",
+        "PFE_2024_10-K#732",
+        "PFE_2024_10-K#487"
+      ]
+    },
+    {
+      "id": "pfe-10",
+      "type": "comparison",
+      "question": "What was Pfizer's operating cash flow in 2024 versus 2023?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#441",
+        "PFE_2024_10-K#839",
+        "PFE_2024_10-K#493",
+        "PFE_2024_10-K#489",
+        "PFE_2024_10-K#311"
+      ]
+    },
+    {
+      "id": "pfe-11",
+      "type": "comparison",
+      "question": "How did Pfizer's long-term debt change between the end of 2023 and the end of 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#658",
+        "PFE_2024_10-K#442",
+        "PFE_2024_10-K#657",
+        "PFE_2024_10-K#669",
+        "PFE_2024_10-K#263"
+      ]
+    },
+    {
+      "id": "pfe-12",
+      "type": "explanation",
+      "question": "Why did Comirnaty revenue decline in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#366",
+        "PFE_2024_10-K#340",
+        "PFE_2024_10-K#843",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#196"
+      ]
+    },
+    {
+      "id": "pfe-13",
+      "type": "explanation",
+      "question": "Why did Pfizer's research and development expenses increase in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#382",
+        "PFE_2024_10-K#592",
+        "PFE_2024_10-K#383",
+        "PFE_2024_10-K#378",
+        "PFE_2024_10-K#851"
+      ]
+    },
+    {
+      "id": "pfe-14",
+      "type": "explanation",
+      "question": "What drove growth in the Vyndaqel family in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#372",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#366",
+        "PFE_2024_10-K#365",
+        "PFE_2024_10-K#756"
+      ]
+    },
+    {
+      "id": "pfe-15",
+      "type": "unanswerable",
+      "question": "How much revenue did Pfizer earn from Ozempic in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#374",
+        "PFE_2024_10-K#820",
+        "PFE_2024_10-K#825",
+        "PFE_2024_10-K#562",
+        "PFE_2024_10-K#821"
+      ]
+    },
+    {
+      "id": "pfe-16",
+      "type": "unanswerable",
+      "question": "What price per dose does Pfizer charge for Comirnaty in the U.S.?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#340",
+        "PFE_2024_10-K#828",
+        "PFE_2024_10-K#379",
+        "PFE_2024_10-K#766",
+        "PFE_2024_10-K#226"
+      ]
+    },
+    {
+      "id": "pfe-17",
+      "type": "unanswerable",
+      "question": "What were Pfizer's actual total revenues for full-year 2025?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#146",
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#364",
+        "PFE_2024_10-K#826"
+      ]
+    },
+    {
+      "id": "lly-01",
+      "type": "lookup",
+      "question": "What was Eli Lilly's total revenue in 2024?",
+      "seconds": 0.03,
+      "source_rank": 3,
+      "retrieved": [
+        "LLY_2024_10-K#373",
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#352",
+        "LLY_2024_10-K#288"
+      ]
+    },
+    {
+      "id": "lly-02",
+      "type": "lookup",
+      "question": "What was Mounjaro's total worldwide revenue in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#287",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#174",
+        "LLY_2024_10-K#371"
+      ]
+    },
+    {
+      "id": "lly-03",
+      "type": "lookup",
+      "question": "What was Eli Lilly's diluted earnings per share in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#330",
+        "LLY_2024_10-K#255",
+        "LLY_2024_10-K#298",
+        "LLY_2024_10-K#337",
+        "LLY_2024_10-K#331"
+      ]
+    },
+    {
+      "id": "lly-04",
+      "type": "lookup",
+      "question": "How many people did Eli Lilly employ at the end of 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#144",
+        "LLY_2024_10-K#118",
+        "LLY_2024_10-K#136",
+        "LLY_2024_10-K#139",
+        "LLY_2024_10-K#331"
+      ]
+    },
+    {
+      "id": "lly-05",
+      "type": "lookup",
+      "question": "How large is the share repurchase program Lilly's board authorized in December 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#250",
+        "LLY_2024_10-K#463",
+        "LLY_2024_10-K#298",
+        "LLY_2024_10-K#458",
+        "LLY_2024_10-K#464"
+      ]
+    },
+    {
+      "id": "lly-06",
+      "type": "lookup",
+      "question": "When does the U.S. compound patent for Kisunla expire?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#81",
+        "LLY_2024_10-K#79",
+        "LLY_2024_10-K#82",
+        "LLY_2024_10-K#80",
+        "LLY_2024_10-K#85"
+      ]
+    },
+    {
+      "id": "lly-07",
+      "type": "lookup",
+      "question": "What were Eli Lilly's research and development expenses in 2024?",
+      "seconds": 0.03,
+      "source_rank": 3,
+      "retrieved": [
+        "LLY_2024_10-K#291",
+        "LLY_2024_10-K#533",
+        "LLY_2024_10-K#330",
+        "LLY_2024_10-K#290",
+        "LLY_2024_10-K#532"
+      ]
+    },
+    {
+      "id": "lly-08",
+      "type": "comparison",
+      "question": "How did Zepbound's revenue change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#288",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#255",
+        "LLY_2024_10-K#174"
+      ]
+    },
+    {
+      "id": "lly-09",
+      "type": "comparison",
+      "question": "How did Lilly's effective tax rate change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#292",
+        "LLY_2024_10-K#473",
+        "LLY_2024_10-K#471",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#331"
+      ]
+    },
+    {
+      "id": "lly-10",
+      "type": "comparison",
+      "question": "How did Eli Lilly's net income change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#331",
+        "LLY_2024_10-K#338",
+        "LLY_2024_10-K#530",
+        "LLY_2024_10-K#255",
+        "LLY_2024_10-K#332"
+      ]
+    },
+    {
+      "id": "lly-11",
+      "type": "comparison",
+      "question": "What was Jardiance's total revenue in 2024 compared with 2023?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#103",
+        "LLY_2024_10-K#391",
+        "LLY_2024_10-K#289",
+        "LLY_2024_10-K#269"
+      ]
+    },
+    {
+      "id": "lly-12",
+      "type": "explanation",
+      "question": "Why did Trulicity revenue fall in the U.S. in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#288",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#174",
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#371"
+      ]
+    },
+    {
+      "id": "lly-13",
+      "type": "explanation",
+      "question": "What drove the improvement in Lilly's gross margin percentage in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#291",
+        "LLY_2024_10-K#290",
+        "LLY_2024_10-K#255",
+        "LLY_2024_10-K#292",
+        "LLY_2024_10-K#364"
+      ]
+    },
+    {
+      "id": "lly-14",
+      "type": "explanation",
+      "question": "Which acquisition mainly accounted for Lilly's 2024 acquired in-process R&D charges?",
+      "seconds": 0.03,
+      "source_rank": 2,
+      "retrieved": [
+        "LLY_2024_10-K#384",
+        "LLY_2024_10-K#291",
+        "LLY_2024_10-K#387",
+        "LLY_2024_10-K#380",
+        "LLY_2024_10-K#383"
+      ]
+    },
+    {
+      "id": "lly-15",
+      "type": "unanswerable",
+      "question": "How many patients were taking Zepbound at the end of 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "LLY_2024_10-K#288",
+        "LLY_2024_10-K#45",
+        "LLY_2024_10-K#44",
+        "LLY_2024_10-K#51",
+        "LLY_2024_10-K#174"
+      ]
+    },
+    {
+      "id": "lly-16",
+      "type": "unanswerable",
+      "question": "What was Novo Nordisk's 2024 revenue from Wegovy?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#373",
+        "LLY_2024_10-K#287",
+        "LLY_2024_10-K#352"
+      ]
+    },
+    {
+      "id": "lly-17",
+      "type": "unanswerable",
+      "question": "What was Eli Lilly's actual total revenue for full-year 2025?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#312",
+        "LLY_2024_10-K#373",
+        "LLY_2024_10-K#364"
+      ]
+    },
+    {
+      "id": "hca-01",
+      "type": "lookup",
+      "question": "What were HCA Healthcare's revenues in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#423",
+        "HCA_2024_10-K#445",
+        "HCA_2024_10-K#424",
+        "HCA_2024_10-K#581"
+      ]
+    },
+    {
+      "id": "hca-02",
+      "type": "lookup",
+      "question": "How many hospitals did HCA operate at December 31, 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#30",
+        "HCA_2024_10-K#39",
+        "HCA_2024_10-K#429",
+        "HCA_2024_10-K#591",
+        "HCA_2024_10-K#678"
+      ]
+    },
+    {
+      "id": "hca-03",
+      "type": "lookup",
+      "question": "How many employees did HCA have at the end of 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#216",
+        "HCA_2024_10-K#30",
+        "HCA_2024_10-K#591",
+        "HCA_2024_10-K#681",
+        "HCA_2024_10-K#674"
+      ]
+    },
+    {
+      "id": "hca-04",
+      "type": "lookup",
+      "question": "How many licensed beds did HCA have at the end of 2024?",
+      "seconds": 0.02,
+      "source_rank": 3,
+      "retrieved": [
+        "HCA_2024_10-K#39",
+        "HCA_2024_10-K#437",
+        "HCA_2024_10-K#124",
+        "HCA_2024_10-K#436",
+        "HCA_2024_10-K#373"
+      ]
+    },
+    {
+      "id": "hca-05",
+      "type": "lookup",
+      "question": "What percentage of uninsured patient admissions came through HCA's emergency rooms in 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#122",
+        "HCA_2024_10-K#394",
+        "HCA_2024_10-K#426",
+        "HCA_2024_10-K#124",
+        "HCA_2024_10-K#126"
+      ]
+    },
+    {
+      "id": "hca-06",
+      "type": "lookup",
+      "question": "How many hospitals did HCA own and operate in Texas at the end of 2024?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#429",
+        "HCA_2024_10-K#343",
+        "HCA_2024_10-K#678",
+        "HCA_2024_10-K#636",
+        "HCA_2024_10-K#373"
+      ]
+    },
+    {
+      "id": "hca-07",
+      "type": "lookup",
+      "question": "How much revenue did HCA receive from Medicaid supplemental and state directed payment programs in 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#107",
+        "HCA_2024_10-K#430",
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#285",
+        "HCA_2024_10-K#442"
+      ]
+    },
+    {
+      "id": "hca-08",
+      "type": "comparison",
+      "question": "How did HCA's total admissions change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#442",
+        "HCA_2024_10-K#394",
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#424",
+        "HCA_2024_10-K#423"
+      ]
+    },
+    {
+      "id": "hca-09",
+      "type": "comparison",
+      "question": "How did net income attributable to HCA Healthcare change from 2023 to 2024?",
+      "seconds": 0.02,
+      "source_rank": 3,
+      "retrieved": [
+        "HCA_2024_10-K#447",
+        "HCA_2024_10-K#583",
+        "HCA_2024_10-K#441",
+        "HCA_2024_10-K#424",
+        "HCA_2024_10-K#392"
+      ]
+    },
+    {
+      "id": "hca-10",
+      "type": "comparison",
+      "question": "What was HCA's diluted earnings per share in 2024 versus 2023?",
+      "seconds": 0.02,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#392",
+        "HCA_2024_10-K#644",
+        "HCA_2024_10-K#441",
+        "HCA_2024_10-K#645",
+        "HCA_2024_10-K#582"
+      ]
+    },
+    {
+      "id": "hca-11",
+      "type": "comparison",
+      "question": "How did salaries and benefits as a percentage of HCA's revenues change from 2023 to 2024?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#443",
+        "HCA_2024_10-K#445",
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#583",
+        "HCA_2024_10-K#444"
+      ]
+    },
+    {
+      "id": "hca-12",
+      "type": "explanation",
+      "question": "What caused the roughly $250 million of additional expenses and lost revenues in HCA's 2024 results?",
+      "seconds": 0.03,
+      "source_rank": 2,
+      "retrieved": [
+        "HCA_2024_10-K#444",
+        "HCA_2024_10-K#392",
+        "HCA_2024_10-K#395",
+        "HCA_2024_10-K#441",
+        "HCA_2024_10-K#446"
+      ]
+    },
+    {
+      "id": "hca-13",
+      "type": "explanation",
+      "question": "What does HCA's equivalent admissions metric measure?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#435",
+        "HCA_2024_10-K#438",
+        "HCA_2024_10-K#125",
+        "HCA_2024_10-K#424",
+        "HCA_2024_10-K#432"
+      ]
+    },
+    {
+      "id": "hca-14",
+      "type": "explanation",
+      "question": "In which two states are HCA's facilities most heavily concentrated?",
+      "seconds": 0.03,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#343",
+        "HCA_2024_10-K#137",
+        "HCA_2024_10-K#48",
+        "HCA_2024_10-K#339",
+        "HCA_2024_10-K#30"
+      ]
+    },
+    {
+      "id": "hca-15",
+      "type": "unanswerable",
+      "question": "What was the average emergency room wait time at HCA hospitals in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#426",
+        "HCA_2024_10-K#122",
+        "HCA_2024_10-K#394",
+        "HCA_2024_10-K#124",
+        "HCA_2024_10-K#436"
+      ]
+    },
+    {
+      "id": "hca-16",
+      "type": "unanswerable",
+      "question": "What was Tenet Healthcare's revenue in 2024?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#423",
+        "HCA_2024_10-K#428",
+        "HCA_2024_10-K#442",
+        "HCA_2024_10-K#424"
+      ]
+    },
+    {
+      "id": "hca-17",
+      "type": "unanswerable",
+      "question": "What were HCA Healthcare's actual revenues for full-year 2025?",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#443",
+        "HCA_2024_10-K#423",
+        "HCA_2024_10-K#581",
+        "HCA_2024_10-K#424",
+        "HCA_2024_10-K#428"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "label": "holdout-baseline",
+  "date": "2026-12-26T02:49:12",
+  "settings": {
+    "questions": "eval/holdout.jsonl",
+    "llm": "llama3.2:3b",
+    "embeddings": "nomic-embed-text",
+    "k": 5,
+    "chunking": "fixed",
+    "search_mode": "vector",
+    "rerank": "off"
+  },
+  "summary": {
+    "questions": 20,
+    "recall_at_k": 0.75,
+    "mrr": 0.522,
+    "median_seconds": 7.12,
+    "answer_accuracy": 0.65,
+    "accuracy_by_type": {
+      "comparison": 0.6,
+      "explanation": 0.75,
+      "lookup": 0.636
+    },
+    "accuracy_when_source_found": 0.867,
+    "correct_refusals": null,
+    "wrong_refusals": 0.2,
+    "citation_correct": 0.625,
+    "wrong_answers": 3,
+    "wrong_answers_flagged": 1
+  },
+  "rows": [
+    {
+      "id": "h-unh-01",
+      "type": "lookup",
+      "question": "What was UnitedHealth's goodwill balance at the end of 2024?",
+      "seconds": 10.92,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#165",
+        "UNH_2024_10-K#12",
+        "UNH_2024_10-K#92",
+        "UNH_2024_10-K#217",
+        "UNH_2024_10-K#90"
+      ],
+      "expected": "$106,734 million",
+      "answer": "$27,161 million. [1]",
+      "correct": false,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-unh-02",
+      "type": "lookup",
+      "question": "How much did UnitedHealth spend on direct response costs for the Change Healthcare cyberattack in 2024?",
+      "seconds": 5.32,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#93",
+        "UNH_2024_10-K#94",
+        "UNH_2024_10-K#92",
+        "UNH_2024_10-K#96",
+        "UNH_2024_10-K#109"
+      ],
+      "expected": "$2.2 billion",
+      "answer": "$2.2 billion [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-unh-03",
+      "type": "comparison",
+      "question": "How did Optum Health's revenues change from 2023 to 2024?",
+      "seconds": 7.01,
+      "source_rank": 4,
+      "retrieved": [
+        "UNH_2024_10-K#106",
+        "UNH_2024_10-K#8",
+        "UNH_2024_10-K#93",
+        "UNH_2024_10-K#103",
+        "UNH_2024_10-K#104"
+      ],
+      "expected": "They rose from $95,319 million to $105,358 million",
+      "answer": "Optum Health's revenues increased by $10,039 million, or 11%, from 2023 to 2024. [2]",
+      "correct": false,
+      "refused": false,
+      "cited_source": false,
+      "warnings": [
+        "Figures not found in the cited passages: ['10039', '11', '2023']"
+      ]
+    },
+    {
+      "id": "h-unh-04",
+      "type": "explanation",
+      "question": "Why did Optum Rx's revenues increase in 2024?",
+      "seconds": 5.77,
+      "source_rank": 1,
+      "retrieved": [
+        "UNH_2024_10-K#106",
+        "UNH_2024_10-K#11",
+        "UNH_2024_10-K#10",
+        "UNH_2024_10-K#140",
+        "UNH_2024_10-K#103"
+      ],
+      "expected": "Higher script volumes from new and existing clients, and growth in pharmacy services",
+      "answer": "Optum Rx's revenues increased in 2024 due to higher script volumes from both new clients and growth in existing clients, as well as growth in pharmacy services. [5]",
+      "correct": true,
+      "refused": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-cvs-01",
+      "type": "lookup",
+      "question": "How many colleagues did CVS Health employ at the end of 2024?",
+      "seconds": 6.47,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#61",
+        "CVS_2024_10-K#359",
+        "CVS_2024_10-K#62",
+        "CVS_2024_10-K#7",
+        "CVS_2024_10-K#260"
+      ],
+      "expected": "Over 300,000",
+      "answer": "As of December 31, 2024, CVS Health employed over 300,000 colleagues primarily in the U.S., including in all 50 states, the District of Columbia, and Puerto Rico, approximately 73% of whom were full-time. [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-cvs-02",
+      "type": "lookup",
+      "question": "How much did CVS pay in dividends in 2024?",
+      "seconds": 9.93,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#263",
+        "CVS_2024_10-K#316",
+        "CVS_2024_10-K#509",
+        "CVS_2024_10-K#504",
+        "CVS_2024_10-K#267"
+      ],
+      "expected": "$3,373 million",
+      "answer": "The quarterly cash dividend declared by the Board was $0.665, $0.605 and $0.55 per share in 2024, 2023 and 2022, respectively. [1][2][3]\n\nNote: The total dividend paid in 2024 is not explicitly stated in the passage. However, we can infer that the quarterly dividend of $0.665 per share was paid for each quarter of 2024.",
+      "correct": false,
+      "refused": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-cvs-03",
+      "type": "comparison",
+      "question": "How did CVS Health's operating cash flow change from 2023 to 2024?",
+      "seconds": 7.89,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#354",
+        "CVS_2024_10-K#555",
+        "CVS_2024_10-K#316",
+        "CVS_2024_10-K#509",
+        "CVS_2024_10-K#290"
+      ],
+      "expected": "It fell from $13,426 million to $9,107 million",
+      "answer": "Net cash provided by operating activities increased from $13,426 million in 2023 to $9,107 million in 2024.",
+      "correct": true,
+      "refused": false,
+      "cited_source": false,
+      "warnings": [
+        "No valid citations"
+      ]
+    },
+    {
+      "id": "h-cvs-04",
+      "type": "explanation",
+      "question": "What drove the decrease in CVS Health's operating income in 2024?",
+      "seconds": 9.83,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#274",
+        "CVS_2024_10-K#273",
+        "CVS_2024_10-K#300",
+        "CVS_2024_10-K#290",
+        "CVS_2024_10-K#352"
+      ],
+      "expected": "Elevated Medicare utilization and higher restructuring charges",
+      "answer": "The decrease in CVS Health's operating income in 2024 was primarily driven by a decrease in adjusted operating income, which is primarily the result of elevated Medicare utilization in the Health Care Benefits segment, and an increase in restructuring charges compared to 2023. [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-pfe-01",
+      "type": "lookup",
+      "question": "What was Pfizer's total Ibrance revenue in 2024?",
+      "seconds": 9.0,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#190",
+        "PFE_2024_10-K#425",
+        "PFE_2024_10-K#186",
+        "PFE_2024_10-K#192",
+        "PFE_2024_10-K#427"
+      ],
+      "expected": "$4,367 million",
+      "answer": "I can't find that in the filings.",
+      "correct": false,
+      "refused": true,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-pfe-02",
+      "type": "lookup",
+      "question": "How much in annual cost synergies does Pfizer expect from the Seagen acquisition?",
+      "seconds": 6.73,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#196",
+        "PFE_2024_10-K#281",
+        "PFE_2024_10-K#194",
+        "PFE_2024_10-K#277",
+        "PFE_2024_10-K#282"
+      ],
+      "expected": "Approximately $1 billion",
+      "answer": "Pfizer expects to generate approximately $1 billion of annual cost synergies, to be achieved by 2026. [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-pfe-03",
+      "type": "comparison",
+      "question": "How did Pfizer's inventories change from the end of 2023 to the end of 2024?",
+      "seconds": 6.71,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#306",
+        "PFE_2024_10-K#190",
+        "PFE_2024_10-K#49",
+        "PFE_2024_10-K#159",
+        "PFE_2024_10-K#186"
+      ],
+      "expected": "They rose from $10,189 million to $10,851 million",
+      "answer": "I can't find that in the filings.",
+      "correct": false,
+      "refused": true,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-pfe-04",
+      "type": "explanation",
+      "question": "Why did Xeljanz revenue decline in 2024?",
+      "seconds": 7.24,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#162",
+        "PFE_2024_10-K#187",
+        "PFE_2024_10-K#95",
+        "PFE_2024_10-K#424",
+        "PFE_2024_10-K#38"
+      ],
+      "expected": "Lower demand from prescribing shifts after label changes, lower U.S. net price, and loss of exclusivity in Canada",
+      "answer": "I can't find that in the filings.",
+      "correct": false,
+      "refused": true,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-lly-01",
+      "type": "lookup",
+      "question": "What were Eli Lilly's total assets at the end of 2024?",
+      "seconds": 10.28,
+      "source_rank": 5,
+      "retrieved": [
+        "LLY_2024_10-K#166",
+        "LLY_2024_10-K#164",
+        "LLY_2024_10-K#167",
+        "LLY_2024_10-K#270",
+        "LLY_2024_10-K#265"
+      ],
+      "expected": "$78,714.9 million",
+      "answer": "$78,714.9 million [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-lly-02",
+      "type": "lookup",
+      "question": "How many people did Lilly employ in research and development at the end of 2024?",
+      "seconds": 6.45,
+      "source_rank": null,
+      "retrieved": [
+        "LLY_2024_10-K#61",
+        "LLY_2024_10-K#60",
+        "LLY_2024_10-K#59",
+        "LLY_2024_10-K#123",
+        "LLY_2024_10-K#62"
+      ],
+      "expected": "Approximately 11,000",
+      "answer": "I can't find that in the filings.",
+      "correct": false,
+      "refused": true,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "h-lly-03",
+      "type": "comparison",
+      "question": "How did Lilly's marketing, selling, and administrative expenses change from 2023 to 2024?",
+      "seconds": 9.97,
+      "source_rank": 4,
+      "retrieved": [
+        "LLY_2024_10-K#164",
+        "LLY_2024_10-K#167",
+        "LLY_2024_10-K#265",
+        "LLY_2024_10-K#163",
+        "LLY_2024_10-K#256"
+      ],
+      "expected": "They rose from $7,403.1 million to $8,593.8 million",
+      "answer": "Lilly's marketing, selling, and administrative expenses increased from $7,403.1 million in 2023 to $8,593.8 million in 2024. [4]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-lly-04",
+      "type": "explanation",
+      "question": "Why did Verzenio revenue grow in the U.S. in 2024?",
+      "seconds": 11.12,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#141",
+        "LLY_2024_10-K#140",
+        "LLY_2024_10-K#139",
+        "LLY_2024_10-K#124",
+        "LLY_2024_10-K#80"
+      ],
+      "expected": "Increased demand, wholesaler buying patterns and higher realized prices",
+      "answer": "Verzenio revenue grew 36 percent in the U.S. in 2024, driven by increased demand, wholesaler buying patterns, and higher realized prices. [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-hca-01",
+      "type": "lookup",
+      "question": "What was HCA's occupancy rate in 2024?",
+      "seconds": 7.7,
+      "source_rank": 4,
+      "retrieved": [
+        "HCA_2024_10-K#242",
+        "HCA_2024_10-K#232",
+        "HCA_2024_10-K#213",
+        "HCA_2024_10-K#239",
+        "HCA_2024_10-K#249"
+      ],
+      "expected": "73%",
+      "answer": "HCA's occupancy rate in 2024 was 73%. [4]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-hca-02",
+      "type": "lookup",
+      "question": "How much revenue did HCA's Florida facilities generate in 2024?",
+      "seconds": 4.89,
+      "source_rank": 4,
+      "retrieved": [
+        "HCA_2024_10-K#242",
+        "HCA_2024_10-K#213",
+        "HCA_2024_10-K#232",
+        "HCA_2024_10-K#235",
+        "HCA_2024_10-K#249"
+      ],
+      "expected": "$16.600 billion",
+      "answer": "$16.600 billion [4]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-hca-03",
+      "type": "comparison",
+      "question": "How did HCA's operating cash flow change from 2023 to 2024?",
+      "seconds": 6.38,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#215",
+        "HCA_2024_10-K#249",
+        "HCA_2024_10-K#242",
+        "HCA_2024_10-K#232",
+        "HCA_2024_10-K#213"
+      ],
+      "expected": "It rose from $9,431 million to $10,514 million",
+      "answer": "Cash flows from operating activities increased $1.083 billion, from $9.431 billion for 2023 to $10.514 billion for 2024. [1]",
+      "correct": true,
+      "refused": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "h-hca-04",
+      "type": "lookup",
+      "question": "Who is HCA Healthcare's independent auditor?",
+      "seconds": 6.69,
+      "source_rank": 4,
+      "retrieved": [
+        "HCA_2024_10-K#302",
+        "HCA_2024_10-K#260",
+        "HCA_2024_10-K#208",
+        "HCA_2024_10-K#259",
+        "HCA_2024_10-K#315"
+      ],
+      "expected": "Ernst & Young LLP",
+      "answer": "Ernst & Young LLP is HCA Healthcare's independent auditor. [2]",
+      "correct": true,
+      "refused": false,
+      "cited_source": false,
+      "warnings": []
+    }
+  ]
+}

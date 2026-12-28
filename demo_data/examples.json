@@ -1,0 +1,299 @@
+[
+ {
+  "question": "How did CVS Health's operating income change in 2024?",
+  "company": "CVS",
+  "answer": "Operating income fell from $13,743 million in 2023 to $8,516 million in 2024, a decrease of $5,227 million (38.0%). [1][2]",
+  "source": "facts",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "CVS HEALTH Corp",
+    "year": 2024,
+    "place": "XBRL OperatingIncomeLoss",
+    "text": "Operating income, 2023: $13,743 million",
+    "link": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000007/cvs-20241231.htm#:~:text=13%2C743",
+    "cited": true
+   },
+   {
+    "n": 2,
+    "company": "CVS HEALTH Corp",
+    "year": 2024,
+    "place": "XBRL OperatingIncomeLoss",
+    "text": "Operating income, 2024: $8,516 million",
+    "link": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000007/cvs-20241231.htm#:~:text=8%2C516",
+    "cited": true
+   }
+  ]
+ },
+ {
+  "question": "How much did UnitedHealth's long-term debt change in 2024?",
+  "company": "UNH",
+  "answer": "Long-term debt, excluding the current portion rose from $58,263 million in 2023 to $72,359 million in 2024, an increase of $14,096 million (24.2%). [1][2]",
+  "source": "facts",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "XBRL LongTermDebtNoncurrent",
+    "text": "Long-term debt, excluding the current portion, 2023: $58,263 million",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=58%2C263",
+    "cited": true
+   },
+   {
+    "n": 2,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "XBRL LongTermDebtNoncurrent",
+    "text": "Long-term debt, excluding the current portion, 2024: $72,359 million",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=72%2C359",
+    "cited": true
+   }
+  ]
+ },
+ {
+  "question": "What percentage of Pfizer's revenue was spent on R&D in 2024?",
+  "company": "PFE",
+  "answer": "Research and development expenses as a percentage of revenue were 17.0% in 2024 ($10,822 million of $63,627 million). [1][2]",
+  "source": "facts",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "XBRL ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+    "text": "Research and development expenses, 2024: $10,822 million",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=10%2C822",
+    "cited": true
+   },
+   {
+    "n": 2,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "XBRL Revenues",
+    "text": "Revenue, 2024: $63,627 million",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=63%2C627",
+    "cited": true
+   }
+  ]
+ },
+ {
+  "question": "Why did Eli Lilly's Trulicity revenue fall in the U.S. in 2024?",
+  "company": "LLY",
+  "answer": "Trulicity revenue fell in the U.S. in 2024 due to decreased volume, primarily driven by competitive dynamics and supply constraints during the first half of 2024. [1]",
+  "source": "search",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "ELI LILLY & Co",
+    "year": 2024,
+    "place": "Item 7 > Revenue > NM - not meaningful",
+    "text": "Revenue of Trulicity decreased 32 percent in the U.S., driven by decreased volume primarily due to competitive dynamics and supply constraints during the first half of 2024. Revenue outside the U.S. decreased 8 percent, driven by decreased volume primarily due to competitive dynamics and actions we have taken to manage demand.\nRevenue of Zepbound in the U.S. in 2024 was $4.93 billion, compared to $175.8 million in 2023. Zepbound launched in the U.S. for the treatment of adult patients with obesity or overweight with weight-related comorbidities in November 2023.",
+    "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm#:~:text=Revenue%20of%20Trulicity%20decreased%2032%20percent%20in%20the",
+    "cited": true
+   },
+   {
+    "n": 2,
+    "company": "ELI LILLY & Co",
+    "year": 2024,
+    "place": "Item 7 > Operating Results—2024 > Revenue",
+    "text": "RESULTS OF OPERATIONS\nOperating Results—2024\nRevenue\nThe following table summarizes our revenue activity by region:\nYear Ended December 31,\n2024 | 2023 | Percent Change\nU.S. | $30,375.2 | $21,791.0 | 39\nOutside U.S. | 14,667.5 | 12,333.1 | 19\nRevenue | $45,042.7 | $34,124.1 | 32\nNumbers may not add due to rounding.\nThe following are components of the change in revenue compared with the prior year:\n2024 vs. 2023\nU.S. | Outside U.S. | Consolidated\nVolume | 31% | 20% | 27%\nPrice | 8% | —% | 5%\nForeign exchange rates | —% | (1)% | —%\nPercent change | 39% | 19% | 32%\nNumbers may not add due to rounding.\nIn the U.S. the increase in volume in 2024 was primarily driven by Zepbound and Mounjaro, partially offset by Trulicity. In the U.S. the higher realized prices in 2024 were primarily driven by Humalog, Mounjaro, Verzenio, and Zepbound.",
+    "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm#:~:text=The%20following%20table%20summarizes%20our%20revenue%20activity%20by",
+    "cited": false
+   },
+   {
+    "n": 3,
+    "company": "ELI LILLY & Co",
+    "year": 2024,
+    "place": "Item 7 > Operating Results—2024 > Revenue",
+    "text": "Outside the U.S. the increase in volume in 2024 was primarily driven by Mounjaro and, to a lesser extent, Verzenio, as well as a one-time payment received of $300.0 million related to Jardiance associated with an amendment to our collaboration with Boehringer Ingelheim. Outside the U.S. the increase in volume in 2024 was partially offset by the 2023 sale of rights for the olanzapine portfolio.\nThe following table summarizes our revenue, including net product revenue and collaboration and other revenue, by product in 2024 compared with 2023:\nYear Ended December 31,\n2024 | 2023 | Percent Change\nU.S. | Outside U.S. | Total | Total\nMounjaro | $8,949.9 | $2,590.2 | $11,540.1 | $5,163.1 | 124\nVerzenio | 3,420.6 | 1,886.0 | 5,306.6 | 3,863.4 | 37\nTrulicity | 3,693.8 | 1,559.7 | 5,253.5 | 7,132.6 | (26)\nZepbound | 4,925.7 | — | 4,925.7 | 175.8 | NM\nJardiance(1) | 1,597.5 | 1,743.4 | 3,340.9 | 2,744.7 | 22\nTaltz | 2,152.3 | 1,108.1 | 3,260.4 | 2,759.6 | 18",
+    "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm#:~:text=Outside%20the%20U.S.%20the%20increase%20in%20volume%20in",
+    "cited": false
+   },
+   {
+    "n": 4,
+    "company": "ELI LILLY & Co",
+    "year": 2024,
+    "place": "Item 1A > Risks Related to Our Business and Industry",
+    "text": "We derived direct product and/or collaboration and other revenues of more than $3 billion for each of Mounjaro, Verzenio, Trulicity, Zepbound, Jardiance (including Glyxambi, Synjardy, and Trijardy XR), and Taltz that collectively accounted for 75 percent of our total revenues in 2024. In particular, Mounjaro, Trulicity, and Zepbound accounted for 48 percent of our total revenues in 2024 and we expect cardiometabolic health products to represent a significant and growing portion of our business, revenues, and prospects. Loss of patent protection, changes in prescription rates, material product liability or pricing litigation, unexpected side effects or safety concerns, significant changes or fluctuations in demand, regulatory proceedings and investigations, negative publicity affecting doctor or patient confidence, pressure from existing or new competitive products, pipeline developments by us or our competitors, counterfeit and illegally compounded drugs, changes in labeling, pricing, and insufficient access, or reimbursement, or actual or perceived supply shortages or disruptions for these products or any of our other major products could materially impact our results of operations or result in significant and sudden declines or volatility in the trading price of our common stock and market capitalization.",
+    "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm#:~:text=We%20derived%20direct%20product%20and%2For%20collaboration%20and%20other",
+    "cited": false
+   },
+   {
+    "n": 5,
+    "company": "ELI LILLY & Co",
+    "year": 2024,
+    "place": "Item 8 > Sales Rebates and Discounts - Background and Uncertainties > Sales Returns - Background and Uncertainties",
+    "text": "•Actual U.S. product returns have been less than 1 percent of our U.S. revenue during each of the past three years and have not fluctuated significantly as a percentage of revenue, although fluctuations are more likely in periods following loss of patent exclusivity for major products in the U.S. market.\nAdjustments to Revenue\nAdjustments to revenue recognized as a result of changes in estimates for our most significant U.S. sales returns, rebates, and discounts liability balances for products shipped in previous periods were less than 3 percent of U.S. revenue during the year ended December 31, 2024, and less than 1 percent of U.S. revenue during each of the years ended December 31, 2023 and 2022.",
+    "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm#:~:text=Actual%20U.S.%20product%20returns%20have%20been%20less%20than",
+    "cited": false
+   }
+  ]
+ },
+ {
+  "question": "What caused the roughly $250 million of additional expenses and lost revenues in HCA's 2024 results?",
+  "company": "HCA",
+  "answer": "The additional expenses and lost revenues of approximately $250 million in HCA's 2024 results were related to Hurricanes Helene and Milton, which impacted the company's facilities in North Carolina and certain facilities in Florida. [1][2]",
+  "source": "search",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "HCA Healthcare, Inc.",
+    "year": 2024,
+    "place": "Item 7 > MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION > AND RESULTS OF OPERATIONS (Continued)",
+    "text": "Net income attributable to HCA Healthcare, Inc. totaled $5.760 billion, or $22.00 per diluted share, for 2024, compared to $5.242 billion, or $18.97 per diluted share, for 2023. The 2024 results include gains on sales of facilities of $14 million, or $0.04 per diluted share. The 2024 results also include additional expenses and losses of revenues estimated at approximately $250 million, or $0.73 per diluted share, related to Hurricanes Helene and Milton, which impacted our facilities in North Carolina and certain facilities in Florida. The 2023 results include losses on sales of facilities of $5 million, or $0.04 per diluted share. Our provisions for income taxes for 2024 and 2023 include tax benefits of $102 million, or $0.39 per diluted share, and $93 million, or $0.34 per diluted share, respectively, related to employee equity award settlements. All “per diluted share” disclosures are based upon amounts net of the applicable income taxes. Shares used for diluted earnings per share were 261.806 million shares and 276.412 million shares for the years ended December 31, 2024 and 2023, respectively. During 2024 and 2023, we repurchased 17.798 million and 14.465 million shares, respectively, of our common stock.",
+    "link": "https://www.sec.gov/Archives/edgar/data/860730/000095017025020134/hca-20241231.htm#:~:text=Net%20income%20attributable%20to%20HCA%20Healthcare%2C%20Inc.%20totaled",
+    "cited": true
+   },
+   {
+    "n": 2,
+    "company": "HCA Healthcare, Inc.",
+    "year": 2024,
+    "place": "Item 7 > AND RESULTS OF OPERATIONS (Continued) > Results of Operations (continued)",
+    "text": "Net income attributable to HCA Healthcare, Inc. totaled $5.760 billion, or $22.00 per diluted share, for 2024, compared to $5.242 billion, or $18.97 per diluted share, for 2023. The 2024 results include gains on sales of facilities of $14 million, or $0.04 per diluted share. The 2024 results also include additional expenses and losses of revenues estimated at approximately $250 million, or $0.73 per diluted share, related to Hurricanes Helene and Milton, which impacted our facilities in North Carolina and certain facilities in Florida. The 2023 results include losses on sales of facilities of $5 million, or $0.04 per diluted share. Our provisions for income taxes for 2024 and 2023 include tax benefits of $102 million, or $0.39 per diluted share, and $93 million, or $0.34 per diluted share, respectively, related to employee equity award settlements. All “per diluted share” disclosures are based upon amounts net of the applicable income taxes. Shares used for diluted earnings per share were 261.806 million shares and 276.412 million shares for the years ended December 31, 2024 and 2023, respectively. During 2024 and 2023, we repurchased 17.798 million and 14.465 million shares, respectively, of our common stock.",
+    "link": "https://www.sec.gov/Archives/edgar/data/860730/000095017025020134/hca-20241231.htm#:~:text=Net%20income%20attributable%20to%20HCA%20Healthcare%2C%20Inc.%20totaled",
+    "cited": true
+   },
+   {
+    "n": 3,
+    "company": "HCA Healthcare, Inc.",
+    "year": 2024,
+    "place": "Item 7 > MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION > AND RESULTS OF OPERATIONS (Continued)",
+    "text": "Interest expense totaled $2.061 billion for 2024, compared to $1.938 billion for 2023. The $123 million increase in interest expense for 2024 was primarily due to an increase in the average debt balance.\nCash flows from operating activities increased $1.083 billion, from $9.431 billion for 2023 to $10.514 billion for 2024. The increase in cash flows from operating activities was related primarily to an increase in net income of $542 million, excluding losses and gains on sales of facilities, and a positive change in working capital items of $351 million, mainly from a decline in inventories and other assets.",
+    "link": "https://www.sec.gov/Archives/edgar/data/860730/000095017025020134/hca-20241231.htm#:~:text=Interest%20expense%20totaled%20%242.061%20billion%20for%202024%2C%20compared",
+    "cited": false
+   },
+   {
+    "n": 4,
+    "company": "HCA Healthcare, Inc.",
+    "year": 2024,
+    "place": "Item 7 > AND RESULTS OF OPERATIONS (Continued) > Results of Operations (continued)",
+    "text": "Other operating expenses, as a percentage of revenues, were 21.0% in 2024 and 19.8% in 2023. Other operating expenses are primarily comprised of contract services, professional fees, repairs and maintenance, rents and leases, utilities, insurance (including professional liability insurance) and nonincome taxes. The 1.2% increase in other operating expenses, as a percentage of revenues for 2024 compared to 2023, was primarily related to increased costs for state provider fees in certain states, professional fees and repairs and maintenance, primarily related to remediation activities in certain hospitals in the state of Florida in response to Hurricane Milton. We have seen inflation have a negative impact on certain of these expenses and expect inflationary pressures will continue to impact operating expenses in 2025. Provisions for losses related to professional liability risks were $627 million and $619 million for 2024 and 2023, respectively. We recorded an increase of $40 million, or $0.11 per diluted share, during 2023 to our provision for professional liability risks related to the receipt of updated actuarial information.",
+    "link": "https://www.sec.gov/Archives/edgar/data/860730/000095017025020134/hca-20241231.htm#:~:text=Other%20operating%20expenses%2C%20as%20a%20percentage%20of%20revenues%2C",
+    "cited": false
+   },
+   {
+    "n": 5,
+    "company": "HCA Healthcare, Inc.",
+    "year": 2024,
+    "place": "Item 7 > AND RESULTS OF OPERATIONS (Continued) > Results of Operations (continued)",
+    "text": "Equity in earnings of affiliates was $23 million for 2024 and $22 million for 2023.\nDepreciation and amortization, as a percentage of revenues, were 4.7% in both 2024 and 2023. Depreciation expense was $3.294 billion for 2024 and $3.052 billion for 2023. The increase of $242 million in depreciation expense relates primarily to capital expenditures at our existing facilities.\nHCA HEALTHCARE, INC.",
+    "link": "https://www.sec.gov/Archives/edgar/data/860730/000095017025020134/hca-20241231.htm#:~:text=Equity%20in%20earnings%20of%20affiliates%20was%20%2423%20million",
+    "cited": false
+   }
+  ]
+ },
+ {
+  "question": "How many people were affected by UnitedHealth's Change Healthcare cyberattack?",
+  "company": "UNH",
+  "answer": "Approximately 190 million individuals were impacted by the Change Healthcare cyberattack. [1]",
+  "source": "search",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "Item 7 > General > Change Healthcare Cyberattack",
+    "text": "We have determined the estimated total number of individuals impacted by the Change Healthcare cyberattack is approximately 190 million. The vast majority of those people have already been provided individual or substitute notice. The final number will be confirmed and filed with the Office for Civil Rights. Change Healthcare is not aware of any misuse of individuals’ information as a result of this incident and has not seen electronic medical record databases appear in the data during the analysis. It is possible that future risks and uncertainties resulting from the Change Healthcare cyberattack, including risks related to impacted data, litigation, reputational harm, and regulatory actions could adversely affect our financial condition or results of operations.",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=We%20have%20determined%20the%20estimated%20total%20number%20of",
+    "cited": true
+   },
+   {
+    "n": 2,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "Item 7 > General > Change Healthcare Cyberattack",
+    "text": "We have substantially mitigated the impact to consumers and care providers of the unprecedented cyberattack on the U.S. health system and restored or replaced the majority of the affected Change Healthcare services. To support care providers we provided interest-free loans of more than $9 billion through December 31, 2024. For the year ended December 31, 2024, we incurred $2.2 billion of direct response costs, including costs associated with providing interest-free loans; increased medical care expenditures, as we suspended some care management activities to help care providers with their workflow processes; network restoration; and notifications of impacted persons. Optum Insight also experienced estimated business disruption impacts of $867 million for the year ended December 31, 2024, reflecting lost revenue while maintaining full readiness of the affected Change Healthcare services. We expect to continue to incur direct response costs and experience business disruption impacts at a lesser extent in 2025 as we work to bring transaction volumes back to pre-event levels and win new business.",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=We%20have%20substantially%20mitigated%20the%20impact%20to%20consumers",
+    "cited": false
+   },
+   {
+    "n": 3,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "Item 7 > Change Healthcare Cyberattack > Business Trends",
+    "text": "Medicaid Redeterminations. Medicaid redeterminations have impacted the number of people served through our Medicaid offerings, partially offset by an increase in consumers served through our commercial offerings as we endeavor to ensure that people and families have continued access to care. The Medicaid redetermination process has also caused a timing mismatch between the current health status of people served through Medicaid and state rate updates, which remained well short of current care activity. We expect this gap between people’s health status and rates will narrow in 2025.",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=Medicaid%20Redeterminations.%20Medicaid%20redeterminations%20have%20impacted%20the%20number",
+    "cited": false
+   },
+   {
+    "n": 4,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "Item 7 > General > Change Healthcare Cyberattack",
+    "text": "Change Healthcare Cyberattack\nAs previously announced, on February 21, 2024, we identified that cybercrime threat actors had gained access to certain Change Healthcare information technology systems. Upon detection of this outside threat, we isolated the impacted systems to protect our partners and customers.",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=As%20previously%20announced%2C%20on%20February%2021%2C%202024%2C%20we",
+    "cited": false
+   },
+   {
+    "n": 5,
+    "company": "UNITEDHEALTH GROUP INC",
+    "year": 2024,
+    "place": "Item 7 > Reportable Segments > UnitedHealthcare",
+    "text": "UnitedHealthcare’s revenues increased due to growth in the number of people served through Medicare Advantage and domestic commercial offerings, partially offset by decreased people served globally due to the sale of the Brazil operations and in Medicaid offerings due to redeterminations. Earnings from operations decreased due to Medicare Advantage funding reductions, the impacts of Medicaid redeterminations, member mix and incremental medical costs for accommodations to support care providers as a result of the Change Healthcare cyberattack, partially offset by gains related to business portfolio refinement, including strategic transactions, and the growth in the number of people served through Medicare Advantage and domestic commercial offerings.",
+    "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm#:~:text=UnitedHealthcare%E2%80%99s%20revenues%20increased%20due%20to%20growth%20in%20the",
+    "cited": false
+   }
+  ]
+ },
+ {
+  "question": "How much revenue did Pfizer earn from Ozempic in 2024?",
+  "company": "PFE",
+  "answer": "I can't find that in the filings.",
+  "source": "search",
+  "warnings": [],
+  "passages": [
+   {
+    "n": 1,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "Item 8 > Pfizer Inc. and Subsidiary Companies > Selected Statement of Operations Information",
+    "text": "(c)Biopharma’s revenues and earnings in 2024 reflect a non-cash favorable product return adjustment of $771 million recorded in the first quarter of 2024 and in 2023 reflected a non-cash revenue reversal of $3.5 billion (see Note 17C). In 2023, Biopharma earnings included approximately $6.2 billion of inventory write-offs and related charges to Cost of sales mainly due to lower-than-expected demand for our COVID-19 products. In 2022, Biopharma earnings included COVID-19-related charges of approximately $1.7 billion to Cost of sales, composed of (i) inventory write-offs of approximately $1.2 billion related to COVID-19\nPfizer Inc. | 2024 Form 10-K | 100",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=%28c%29Biopharma%E2%80%99s%20revenues%20and%20earnings%20in%202024%20reflect%20a",
+    "cited": false
+   },
+   {
+    "n": 2,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "Item 8 > Notes to Consolidated Financial Statements > Pfizer Inc. and Subsidiary Companies",
+    "text": "(MILLIONS) | 2024 | 2023 | 2022\nOther (income)/deductions––net | (416) | (543) | (685)\nBiopharma earnings | $28,139 | $15,923 | $47,939\nRevenues - Comirnaty | $5,353 | $11,220 | $37,809\nRevenues - Paxlovid | $5,716 | $1,279 | $18,933\nRevenues - excluding Comirnaty and Paxlovid | $51,331 | $45,738 | $43,084\nB. Geographic Information\nThe following summarizes revenues by geographic area:\nYear Ended December 31,\n(MILLIONS) | 2024 | 2023 | 2022\nUnited States | $38,691 | $28,145 | $43,317\nInternational:\nDeveloped Markets | 16,057 | 20,910 | 40,534\nEmerging Markets | 8,879 | 10,498 | 17,324\nTotal revenues | $63,627 | $59,553 | $101,175",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=The%20following%20summarizes%20revenues%20by%20geographic%20area%3A",
+    "cited": false
+   },
+   {
+    "n": 3,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "Item 7 > Biopharma > Revenue",
+    "text": "Product | GlobalRevenues | Region | 2024 | 2023 | Total | Oper. | Operational Results Commentary\nProduct | GlobalRevenues | Region | 2024 | 2023 | Total | Oper. | Operational Results Commentary\nInt’l. | — | — | — | —\nPadcev | $1,588Up *(operationally) | U.S. | $1,561 | $53 | * | Growth driven by the acquisition of Seagen in the fourth quarter of 2023 as well as strong demand.\nInt’l. | 27 | — | * | *\nWorldwide | $1,588 | $53 | * | *\nNurtec ODT/Vydura | $1,263Up 36%(operationally) | U.S. | $1,193 | $908 | 31 | Growth primarily driven by strong demand in the U.S. and, to a much lesser extent, recent launches in international markets, partially offset by lower net price in the U.S. due to unfavorable changes in channel mix.\nInt’l. | 69 | 20 | * | *\nWorldwide | $1,263 | $928 | 36 | 36",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=1%2C588",
+    "cited": false
+   },
+   {
+    "n": 4,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "Item 8 > Pfizer Inc. and Subsidiary Companies > Unaudited Supplemental Pro Forma Consolidated Results",
+    "text": "Unaudited Supplemental Pro Forma Consolidated Results\nYear Ended December 31,\n(MILLIONS, EXCEPT PER SHARE DATA) | 2023 | 2022\nRevenues | $61,893 | $103,137\nNet income/(loss) attributable to Pfizer Inc. common shareholders | (1,481) | 27,870\nDiluted earnings/(loss) per share attributable to Pfizer Inc. common shareholders | (0.26) | 4.86\nThe unaudited supplemental pro forma consolidated results do not purport to reflect what the combined company’s results of operations would have been had the acquisition occurred on January 1, 2022, nor do they project the future results of operations of the combined company or reflect the expected realization of any cost savings associated with the acquisition. The actual results of operations of the combined company may differ significantly from the pro forma information reflected here due to many factors.",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=Unaudited%20Supplemental%20Pro%20Forma%20Consolidated%20Results",
+    "cited": false
+   },
+   {
+    "n": 5,
+    "company": "PFIZER INC",
+    "year": 2024,
+    "place": "Item 8 > Notes to Consolidated Financial Statements > Pfizer Inc. and Subsidiary Companies",
+    "text": "Notes to Consolidated Financial Statements\nPfizer Inc. and Subsidiary Companies\nproducts that exceeded or were expected to exceed their approved shelf-lives prior to being used and (ii) charges of approximately $0.5 billion, primarily related to excess raw materials for Paxlovid. Biopharma’s earnings also include dividend income from our investment in ViiV of $272 million in 2024, $265 million in 2023 and $314 million in 2022.\n(d)Other business activities include revenues and costs associated with PC1 and Pfizer Ignite as well as costs that we do not allocate to our operating segments, per above.\n(e)Certain significant items are substantive and/or unusual, and in some cases recurring, items (as noted above).",
+    "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm#:~:text=Notes%20to%20Consolidated%20Financial%20Statements",
+    "cited": false
+   }
+  ]
+ }
+]

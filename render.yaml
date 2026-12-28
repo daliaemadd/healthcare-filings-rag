@@ -1,0 +1,13 @@
+# Render reads this to create the free demo.
+services:
+  - type: web
+    name: healthcare-filings-rag
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_PROVIDER
+        value: anthropic
+      # Render asks for this when you create the app. Never write the key here.
+      - key: ANTHROPIC_API_KEY
+        sync: false

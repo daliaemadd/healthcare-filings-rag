@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Healthcare Filings RAG</title>
+  <meta name="description" content="Ask about five healthcare companies' annual reports and check every answer against its source.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23f9b9c8'/%3E%3Crect x='3' y='3' width='10' height='2' fill='%23260a15'/%3E%3Crect x='3' y='7' width='10' height='3' fill='%23c4123a'/%3E%3Crect x='3' y='12' width='6' height='2' fill='%23260a15'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="band top">
+    <nav>
+      <strong>Healthcare Filings RAG</strong>
+      <a href="#results">Test results</a>
+      <a href="/docs">API</a>
+    </nav>
+    <form id="form">
+      <div class="ask">
+        <h1>Ask a healthcare company’s annual report</h1>
+        <p>Each answer comes with the passage it was drawn from and a link to it in the SEC filing.</p>
+        <label for="question">Your question</label>
+        <div class="field">
+          <textarea id="question" rows="2" maxlength="300" required placeholder="What was Pfizer's net income in 2024?"></textarea>
+          <button id="submit" type="submit">Ask</button>
+        </div>
+      </div>
+      <fieldset>
+        <legend>Pick a company, or name one in your question</legend>
+        <div id="companies"></div>
+        <p id="scale" hidden>Bars show 2024 revenue.</p>
+      </fieldset>
+    </form>
+  </header>
+
+  <main>
+    <div class="band work">
+      <section id="examples" aria-labelledby="examples-title" hidden>
+        <h2 id="examples-title">Example questions</h2>
+        <ul id="example-list"></ul>
+      </section>
+      <div class="output">
+        <p id="status" role="status" aria-live="polite"></p>
+        <div id="result" hidden>
+          <section aria-labelledby="asked">
+            <h2 id="asked"></h2>
+            <p id="headline"></p>
+            <div id="chart"></div>
+            <p id="answer"></p>
+            <ul id="warnings"></ul>
+            <p id="method"></p>
+          </section>
+          <section class="evidence" aria-labelledby="sources-title">
+            <h2 id="sources-title">Sources</h2>
+            <ol id="source-list"></ol>
+            <details id="more" hidden>
+              <summary></summary>
+              <ol id="more-list"></ol>
+            </details>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <section id="results" class="band scores">
+      <h2>Correct answers rose from 53% to 94%</h2>
+      <p class="lead">I re-ran the same 85-question test after each big change. Scores are the share of answerable questions it got right. The 20 held-out questions weren’t used for tuning, so they’re the fairer check.</p>
+      <table>
+        <thead><tr><th scope="col">Version</th><th scope="col">85-question test</th><th scope="col">20 held-out questions</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Basic RAG <span>Fixed-size chunks and vector search</span></th><td data-score="52.9">52.9%</td><td data-score="65">65%</td></tr>
+          <tr><th scope="row">Better search <span>Chunks that follow headings and tables, keyword search, a reranker</span></th><td data-score="87.1">87.1%</td><td data-score="75">75%</td></tr>
+          <tr><th scope="row">Exact figures <span>Standard figures looked up in SEC data, with the math done in code</span></th><td data-score="92.9">92.9%</td><td data-score="85">85%</td></tr>
+          <tr><th scope="row">Hosted version <span>Lighter search for a small server, with Claude Haiku 5.5 writing the answers</span></th><td data-score="94.3">94.3%</td><td data-score="90">90%</td></tr>
+        </tbody>
+      </table>
+      <div class="notes">
+        <p><strong>It says when it doesn’t know.</strong> All 15 questions the filings can’t answer were declined, in every version.</p>
+        <p><strong>Standard figures skip the AI.</strong> All 50 test answers taken from SEC structured data were correct.</p>
+        <p><strong>What wrote the answers.</strong> The first three versions used Llama 3.2 3B on a laptop. <span id="setup"></span></p>
+      </div>
+    </section>
+  </main>
+  <footer class="band">
+    <p>A student project covering five companies’ 2024 10-Ks. It can be wrong, so check the sources. Not investment advice.</p>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

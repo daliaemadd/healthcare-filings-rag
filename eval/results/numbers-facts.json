@@ -1,0 +1,732 @@
+{
+  "label": "numbers-facts",
+  "date": "2026-12-26T03:31:30",
+  "settings": {
+    "questions": "eval/numbers.jsonl",
+    "llm": "llama3.2:3b",
+    "embeddings": "nomic-embed-text",
+    "k": 5,
+    "chunking": "structured",
+    "search_mode": "hybrid",
+    "rerank": "blend",
+    "use_facts": true
+  },
+  "summary": {
+    "questions": 33,
+    "recall_at_k": 0.516,
+    "mrr": 0.278,
+    "median_seconds": 0.01,
+    "answer_accuracy": 0.839,
+    "accuracy_by_type": {
+      "comparison": 0.9,
+      "lookup": 0.81
+    },
+    "accuracy_when_source_found": 0.875,
+    "correct_refusals": 1.0,
+    "wrong_refusals": 0.032,
+    "citation_correct": 0.5,
+    "answered_from_facts": 20,
+    "facts_accuracy": 1.0,
+    "wrong_answers": 4,
+    "wrong_answers_flagged": 1
+  },
+  "rows": [
+    {
+      "id": "n-unh-01",
+      "type": "lookup",
+      "question": "How much profit did UnitedHealth make in 2024?",
+      "seconds": 0.01,
+      "source_rank": 4,
+      "retrieved": [
+        "UNH_2024_10-K#207",
+        "UNH_2024_10-K#289",
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#270",
+        "UNH_2024_10-K#208"
+      ],
+      "expected": "$14,405 million attributable to common shareholders ($15,242 million in total)",
+      "answer": "Net income attributable to the company's shareholders was $14,405 million in 2024. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-unh-02",
+      "type": "lookup",
+      "question": "What was UnitedHealth's operating profit for the year 2023?",
+      "seconds": 0.01,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#207",
+        "UNH_2024_10-K#315",
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#191",
+        "UNH_2024_10-K#347"
+      ],
+      "expected": "$32,358 million",
+      "answer": "Operating income was $32,358 million in 2023. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-unh-03",
+      "type": "comparison",
+      "question": "By what percent did UnitedHealth's sales grow from 2022 to 2023?",
+      "seconds": 0.02,
+      "source_rank": 4,
+      "retrieved": [
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#216",
+        "UNH_2024_10-K#209",
+        "UNH_2024_10-K#268",
+        "UNH_2024_10-K#214"
+      ],
+      "expected": "14.6%, from $324,162 million to $371,622 million",
+      "answer": "Revenue rose from $324,162 million in 2022 to $371,622 million in 2023, an increase of $47,460 million (14.6%). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-unh-04",
+      "type": "lookup",
+      "question": "What was UnitedHealth's EPS in 2022?",
+      "seconds": 0.01,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#381",
+        "UNH_2024_10-K#191",
+        "UNH_2024_10-K#443",
+        "UNH_2024_10-K#426",
+        "UNH_2024_10-K#420"
+      ],
+      "expected": "$21.18",
+      "answer": "Diluted earnings per share was $21.18 in 2022. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-unh-05",
+      "type": "lookup",
+      "question": "How much long-term debt did UnitedHealth have at the end of 2023?",
+      "seconds": 0.01,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#339",
+        "UNH_2024_10-K#335",
+        "UNH_2024_10-K#442",
+        "UNH_2024_10-K#289",
+        "UNH_2024_10-K#440"
+      ],
+      "expected": "$58,263 million",
+      "answer": "Long-term debt, excluding the current portion was $58,263 million in 2023. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-cvs-01",
+      "type": "lookup",
+      "question": "What did CVS Health report as net income for 2022?",
+      "seconds": 0.0,
+      "source_rank": 1,
+      "retrieved": [
+        "CVS_2024_10-K#662",
+        "CVS_2024_10-K#663",
+        "CVS_2024_10-K#856",
+        "CVS_2024_10-K#670",
+        "CVS_2024_10-K#673"
+      ],
+      "expected": "$4,311 million attributable to CVS Health ($4,327 million in total)",
+      "answer": "Net income attributable to the company's shareholders was $4,311 million in 2022. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-cvs-02",
+      "type": "comparison",
+      "question": "How much did CVS Health's operating income drop in 2024, in dollars?",
+      "seconds": 0.0,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#513",
+        "CVS_2024_10-K#553",
+        "CVS_2024_10-K#565",
+        "CVS_2024_10-K#544",
+        "CVS_2024_10-K#541"
+      ],
+      "expected": "$5,227 million",
+      "answer": "Operating income fell from $13,743 million in 2023 to $8,516 million in 2024, a decrease of $5,227 million (38.0%). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-cvs-03",
+      "type": "lookup",
+      "question": "What were CVS's total liabilities at year-end 2024?",
+      "seconds": 4.84,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#889",
+        "CVS_2024_10-K#888",
+        "CVS_2024_10-K#892",
+        "CVS_2024_10-K#1023",
+        "CVS_2024_10-K#825"
+      ],
+      "expected": "$177,485 million",
+      "answer": "$15,064 million. [1]",
+      "correct": false,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "n-cvs-04",
+      "type": "comparison",
+      "question": "CVS inventories 2024 vs 2023",
+      "seconds": 0.03,
+      "source_rank": null,
+      "retrieved": [
+        "CVS_2024_10-K#575",
+        "CVS_2024_10-K#509",
+        "CVS_2024_10-K#557",
+        "CVS_2024_10-K#548",
+        "CVS_2024_10-K#569"
+      ],
+      "expected": "$18,107 million versus $18,025 million",
+      "answer": "Inventories rose from $18,025 million in 2023 to $18,107 million in 2024, an increase of $82 million (0.5%). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-01",
+      "type": "comparison",
+      "question": "How far did Pfizer's revenue fall in 2023?",
+      "seconds": 5.66,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#826",
+        "PFE_2024_10-K#832",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#844"
+      ],
+      "expected": "From $101,175 million to $59,553 million",
+      "answer": "I can't find that in the filings.",
+      "correct": false,
+      "refused": true,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-02",
+      "type": "lookup",
+      "question": "What was Pfizer's R&D spending in 2022?",
+      "seconds": 0.01,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#82",
+        "PFE_2024_10-K#84",
+        "PFE_2024_10-K#80",
+        "PFE_2024_10-K#812",
+        "PFE_2024_10-K#813"
+      ],
+      "expected": "$11,428 million",
+      "answer": "Research and development expenses were $11,428 million in 2022. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-03",
+      "type": "comparison",
+      "question": "What percentage of Pfizer's revenue was spent on R&D in 2024?",
+      "seconds": 0.01,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#826",
+        "PFE_2024_10-K#832",
+        "PFE_2024_10-K#82",
+        "PFE_2024_10-K#831"
+      ],
+      "expected": "17.0% ($10,822 million of $63,627 million)",
+      "answer": "Research and development expenses as a percentage of revenue were 17.0% in 2024 ($10,822 million of $63,627 million). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-04",
+      "type": "lookup",
+      "question": "How much cash and cash equivalents did Pfizer have at the end of 2024?",
+      "seconds": 0.0,
+      "source_rank": 3,
+      "retrieved": [
+        "PFE_2024_10-K#492",
+        "PFE_2024_10-K#441",
+        "PFE_2024_10-K#483",
+        "PFE_2024_10-K#493",
+        "PFE_2024_10-K#489"
+      ],
+      "expected": "$1,043 million",
+      "answer": "Cash and cash equivalents were $1,043 million in 2024. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-05",
+      "type": "comparison",
+      "question": "What was the percentage increase in Pfizer's SG&A from 2022 to 2023?",
+      "seconds": 0.01,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#832",
+        "PFE_2024_10-K#365",
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#831",
+        "PFE_2024_10-K#366"
+      ],
+      "expected": "8.0%, from $13,677 million to $14,771 million",
+      "answer": "Selling, general and administrative expenses rose from $13,677 million in 2022 to $14,771 million in 2023, an increase of $1,094 million (8.0%). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-lly-01",
+      "type": "lookup",
+      "question": "Lilly net earnings 2022",
+      "seconds": 0.01,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#331",
+        "LLY_2024_10-K#330",
+        "LLY_2024_10-K#255",
+        "LLY_2024_10-K#534",
+        "LLY_2024_10-K#338"
+      ],
+      "expected": "$6,244.8 million",
+      "answer": "Net income attributable to the company's shareholders was $6,244.8 million in 2022. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-lly-02",
+      "type": "comparison",
+      "question": "By what percentage did Eli Lilly's revenue increase in 2024?",
+      "seconds": 0.01,
+      "source_rank": 2,
+      "retrieved": [
+        "LLY_2024_10-K#291",
+        "LLY_2024_10-K#255",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#287"
+      ],
+      "expected": "32.0%",
+      "answer": "Revenue rose from $34,124.1 million in 2023 to $45,042.7 million in 2024, an increase of $10,918.6 million (32.0%). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-lly-03",
+      "type": "comparison",
+      "question": "What was R&D as a percentage of revenue at Eli Lilly in 2024?",
+      "seconds": 0.0,
+      "source_rank": null,
+      "retrieved": [
+        "LLY_2024_10-K#291",
+        "LLY_2024_10-K#364",
+        "LLY_2024_10-K#352",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#255"
+      ],
+      "expected": "24.4%",
+      "answer": "Research and development expenses as a percentage of revenue were 24.4% in 2024 ($10,990.6 million of $45,042.7 million). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-lly-04",
+      "type": "lookup",
+      "question": "What was Lilly's operating cash flow in 2023?",
+      "seconds": 0.01,
+      "source_rank": 5,
+      "retrieved": [
+        "LLY_2024_10-K#338",
+        "LLY_2024_10-K#296",
+        "LLY_2024_10-K#293",
+        "LLY_2024_10-K#442",
+        "LLY_2024_10-K#339"
+      ],
+      "expected": "$4,240.1 million",
+      "answer": "Net cash provided by operating activities was $4,240.1 million in 2023. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-hca-01",
+      "type": "comparison",
+      "question": "How much did HCA's revenues grow between 2023 and 2024, in percent?",
+      "seconds": 0.0,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#423",
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#442",
+        "HCA_2024_10-K#424",
+        "HCA_2024_10-K#445"
+      ],
+      "expected": "8.7%",
+      "answer": "Revenue rose from $64,968 million in 2023 to $70,603 million in 2024, an increase of $5,635 million (8.7%). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-hca-02",
+      "type": "lookup",
+      "question": "What was HCA's interest expense in 2024?",
+      "seconds": 0.0,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#395",
+        "HCA_2024_10-K#446",
+        "HCA_2024_10-K#458",
+        "HCA_2024_10-K#465",
+        "HCA_2024_10-K#618"
+      ],
+      "expected": "$2,061 million",
+      "answer": "Interest expense was $2,061 million in 2024. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-hca-03",
+      "type": "lookup",
+      "question": "How much did HCA pay in dividends during 2024?",
+      "seconds": 0.0,
+      "source_rank": 4,
+      "retrieved": [
+        "HCA_2024_10-K#363",
+        "HCA_2024_10-K#455",
+        "HCA_2024_10-K#380",
+        "HCA_2024_10-K#452",
+        "HCA_2024_10-K#457"
+      ],
+      "expected": "$690 million",
+      "answer": "Cash dividends paid were $690 million in 2024. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-hca-04",
+      "type": "comparison",
+      "question": "What was HCA's net income as a percentage of revenue in 2024?",
+      "seconds": 0.0,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#445",
+        "HCA_2024_10-K#392",
+        "HCA_2024_10-K#447",
+        "HCA_2024_10-K#581",
+        "HCA_2024_10-K#441"
+      ],
+      "expected": "8.2%",
+      "answer": "Net income attributable to the company's shareholders as a percentage of revenue was 8.2% in 2024 ($5,760 million of $70,603 million). [1][2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": true,
+      "cited_source": null,
+      "warnings": []
+    },
+    {
+      "id": "n-unh-06",
+      "type": "lookup",
+      "question": "What were Optum Rx's revenues in 2024?",
+      "seconds": 5.71,
+      "source_rank": 4,
+      "retrieved": [
+        "UNH_2024_10-K#221",
+        "UNH_2024_10-K#219",
+        "UNH_2024_10-K#45",
+        "UNH_2024_10-K#382",
+        "UNH_2024_10-K#286"
+      ],
+      "expected": "$133,231 million",
+      "answer": "Optum Rx's revenues in 2024 were $133,231 million. [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": [
+        "Figures not found in the cited passages: ['133231']"
+      ]
+    },
+    {
+      "id": "n-unh-07",
+      "type": "lookup",
+      "question": "How much income tax did UnitedHealth actually pay in cash in 2024?",
+      "seconds": 6.63,
+      "source_rank": null,
+      "retrieved": [
+        "UNH_2024_10-K#348",
+        "UNH_2024_10-K#342",
+        "UNH_2024_10-K#270",
+        "UNH_2024_10-K#343",
+        "UNH_2024_10-K#440"
+      ],
+      "expected": "$4,620 million",
+      "answer": "According to [5], the cash paid for income taxes in 2024 was $2,450.",
+      "correct": false,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "n-cvs-05",
+      "type": "lookup",
+      "question": "What was the operating loss in CVS Health's Health Care Benefits segment in 2024?",
+      "seconds": 8.18,
+      "source_rank": 2,
+      "retrieved": [
+        "CVS_2024_10-K#513",
+        "CVS_2024_10-K#541",
+        "CVS_2024_10-K#526",
+        "CVS_2024_10-K#540",
+        "CVS_2024_10-K#565"
+      ],
+      "expected": "$984 million",
+      "answer": "The operating loss in CVS Health's Health Care Benefits segment in 2024 was $(984) million. [2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "n-cvs-06",
+      "type": "lookup",
+      "question": "What was CVS Health's basic earnings per share in 2024?",
+      "seconds": 5.37,
+      "source_rank": 4,
+      "retrieved": [
+        "CVS_2024_10-K#963",
+        "CVS_2024_10-K#599",
+        "CVS_2024_10-K#970",
+        "CVS_2024_10-K#662",
+        "CVS_2024_10-K#486"
+      ],
+      "expected": "$3.67",
+      "answer": "$3.67 [4]",
+      "correct": true,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-06",
+      "type": "lookup",
+      "question": "How much revenue did Pfizer earn from Paxlovid in 2024?",
+      "seconds": 7.35,
+      "source_rank": 3,
+      "retrieved": [
+        "PFE_2024_10-K#844",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#825",
+        "PFE_2024_10-K#843",
+        "PFE_2024_10-K#821"
+      ],
+      "expected": "$5,716 million",
+      "answer": "$1.2 billion from two one-time items: a $771 million favorable final adjustment recorded in the first quarter of 2024 to the aforementioned $3.5 billion revenue reversal; and $442 million from the one-time contractual delivery of treatment courses to the U.S. SNS. [2]",
+      "correct": false,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-07",
+      "type": "lookup",
+      "question": "What were Pfizer's royalty revenues in 2024?",
+      "seconds": 5.73,
+      "source_rank": 1,
+      "retrieved": [
+        "PFE_2024_10-K#478",
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#838",
+        "PFE_2024_10-K#843",
+        "PFE_2024_10-K#831"
+      ],
+      "expected": "$1,423 million",
+      "answer": "Pfizer's royalty revenues in 2024 were $1,423 million. [3]",
+      "correct": true,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "n-lly-05",
+      "type": "lookup",
+      "question": "What was Lilly's revenue outside the United States in 2024?",
+      "seconds": 7.0,
+      "source_rank": 2,
+      "retrieved": [
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#287",
+        "LLY_2024_10-K#288",
+        "LLY_2024_10-K#289"
+      ],
+      "expected": "$14,667.5 million",
+      "answer": "$14,667.5 billion [2]",
+      "correct": true,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "n-lly-06",
+      "type": "lookup",
+      "question": "How much revenue did Verzenio bring in worldwide in 2024?",
+      "seconds": 10.31,
+      "source_rank": 1,
+      "retrieved": [
+        "LLY_2024_10-K#285",
+        "LLY_2024_10-K#287",
+        "LLY_2024_10-K#284",
+        "LLY_2024_10-K#174",
+        "LLY_2024_10-K#255"
+      ],
+      "expected": "$5,306.6 million",
+      "answer": "Verzenio revenue outside the U.S. increased 39 percent in 2024, driven by increased demand. [2] \n\nAccording to the table, Verzenio revenue outside the U.S. in 2024 was $1,886.0 million.",
+      "correct": false,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": [
+        "Figures not found in the cited passages: ['1886.0']"
+      ]
+    },
+    {
+      "id": "n-hca-05",
+      "type": "lookup",
+      "question": "How much revenue did HCA's Texas hospitals and facilities generate in 2024?",
+      "seconds": 8.24,
+      "source_rank": 1,
+      "retrieved": [
+        "HCA_2024_10-K#429",
+        "HCA_2024_10-K#343",
+        "HCA_2024_10-K#636",
+        "HCA_2024_10-K#423",
+        "HCA_2024_10-K#393"
+      ],
+      "expected": "$19.832 billion",
+      "answer": "$19.832 billion [1]",
+      "correct": true,
+      "refused": false,
+      "from_facts": false,
+      "cited_source": true,
+      "warnings": []
+    },
+    {
+      "id": "n-hca-06",
+      "type": "unanswerable",
+      "question": "What was HCA's revenue in 2025?",
+      "seconds": 6.31,
+      "source_rank": null,
+      "retrieved": [
+        "HCA_2024_10-K#393",
+        "HCA_2024_10-K#444",
+        "HCA_2024_10-K#581",
+        "HCA_2024_10-K#454",
+        "HCA_2024_10-K#423"
+      ],
+      "expected": null,
+      "answer": "I can't find that in the filings.",
+      "correct": true,
+      "refused": true,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": []
+    },
+    {
+      "id": "n-pfe-08",
+      "type": "unanswerable",
+      "question": "What was Moderna's revenue in 2024?",
+      "seconds": 6.79,
+      "source_rank": null,
+      "retrieved": [
+        "PFE_2024_10-K#94",
+        "PFE_2024_10-K#826",
+        "PFE_2024_10-K#320",
+        "PFE_2024_10-K#832",
+        "PFE_2024_10-K#831"
+      ],
+      "expected": null,
+      "answer": "I can't find that in the filings.",
+      "correct": true,
+      "refused": true,
+      "from_facts": false,
+      "cited_source": false,
+      "warnings": []
+    }
+  ]
+}
